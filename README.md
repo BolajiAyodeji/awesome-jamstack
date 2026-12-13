@@ -116,6 +116,7 @@ to global deployment.
  * [Building a JAMstack Blog: Gatsby and ButterCMS on Netlify](https://buttercms.com/blog/building-a-jamstack-blog-gatsby-and-buttercms-on-netlify)
  * [Making Sense of Jamstack & Serverless Architecture](https://snipcart.com/blog/jamstack-serverless-backend)
  * [Jamstack Ecosystem](https://bejamas.io/blog/jamstack-ecosystem/)
+ * [How to Host a Framer Site on Cloudflare Pages](https://deframer.co/blog/host-a-framer-site-on-cloudflare-pages)
  
 ## Speaker Decks
 
