@@ -80,6 +80,7 @@ to global deployment.
  * [What is JAMstack and why you should try it](https://www.giftegwuenu.com/what-is-ja-mstack-and-why-you-should-try-it)
  * [Static Websites + JAMstack = <3](https://julian.is/article/static-websites-and-jamstack/)
  * [How to Build a JAMstack Website](https://cosmicjs.com/blog/how-to-build-a-jamstack-website)
+ * [Static Prerendered React on Edge CDNs](https://www.gurdharam.com/blog/affordable-business-website-development-india)
  * [Useful APIs to know when building a JAMstack app](https://blog.logrocket.com/jamstack-app-apis/)
  * [Go static: 5 reasons to try JAMstack on your next project](https://builtvisible.com/go-static-try-jamstack/)
  * [JAMstack for Clients: On Benefits & Static Site CMS](https://snipcart.com/blog/jamstack-clients-static-site-cms)
