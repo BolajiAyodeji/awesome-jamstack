@@ -174,6 +174,7 @@ to global deployment.
 * [ecommerce-netlify.netlify.com](https://ecommerce-netlify.netlify.com) - A JAMstack Ecommerce Site built with Nuxt and Netlify Functions. ([source](https://github.com/sdras/ecommerce-netlify))
 * [bolajiayodeji.com](https://bolajiayodeji.com) - A JAMstack site built with Nextjs and deployed on Firebase. ([source](https://github.com/BolajiAyodeji/bolajiayodeji.com))
 * [parish.cv](https://parish.cv) - A VS Code-inspired developer portfolio built with React, TypeScript, Vite, Tailwind CSS, and deployed on Cloudflare Workers.
+* [WebGPU Storm Clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) - A single-file demo built with Bun and hosted on GitHub Pages. Contains lightning flashes. ([source](https://github.com/anriku-ventures/webgpu-storm-clouds))
 
 ## Contributing
 
