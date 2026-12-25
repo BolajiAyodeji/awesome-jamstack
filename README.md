@@ -116,6 +116,7 @@ to global deployment.
  * [Building a JAMstack Blog: Gatsby and ButterCMS on Netlify](https://buttercms.com/blog/building-a-jamstack-blog-gatsby-and-buttercms-on-netlify)
  * [Making Sense of Jamstack & Serverless Architecture](https://snipcart.com/blog/jamstack-serverless-backend)
  * [Jamstack Ecosystem](https://bejamas.io/blog/jamstack-ecosystem/)
+ * [Cloudflare Pages、Vercel、Netlify 免费档对比（2026）](https://vpslu.com/yangmao/cloudflare-pages-vs-vercel-vs-netlify-free-2026.html)
  
 ## Speaker Decks
 
