@@ -72,6 +72,7 @@ to global deployment.
 * [HonorBox](https://honorboxx.github.io/honorbox/) - Sell digital products from your Jamstack site with just Stripe and GitHub.
 * [Hakanai Broadcast](https://broadcast.hakanai.io) - Turn your site's RSS feed into an email newsletter and automatically post new content to social networks.
 * [JustBlogged](https://justblogged.com/) - A no-setup blogging platform with built-in SEO, custom domains, and beautiful themes.
+* [Vue / Nuxt Hosting Picker](https://vuetelemetry.com/vue-nuxt-hosting-picker) - Free four-question tool that tells whether a Vue SPA or Nuxt app fits a static host, a managed Node platform or a VPS, with memory sizing and list prices.
 
 ## Articles
 
